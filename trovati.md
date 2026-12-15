@@ -21,3 +21,5 @@
 | 2026-10-28 22:04 | I.C. A. PACINOTTI - S.CESARIO | MODENA | Laboratorio musicale Percorsi a 6 corde – corso di chitarra a.s. 2023/2024 NEWS | https://www.icapacinotti.edu.it/pagine/laboratorio-musicale-percorsi-a-6-corde--corso-di-chitarra-as-20232024 |
 | 2026-10-29 02:14 | I.C. MONTALDO | GENOVA | Chitarra | https://www.icmontaldo-genova.edu.it/cerca?tag=chitarra+ |
 | 2026-10-29 04:06 | IS VITTORIO EMANUELE II-RUFFINI | GENOVA | Chitarra | https://www.ver.edu.it/cerca?tag=chitarra+ |
+| 2026-12-15 06:43 | I.C. SUD 1 BRESCIA | BRESCIA | Nuovo Avviso di interpello per conferimento di n. 1 supplenza fino al 22/12/2026 n. 18 h settimanali - Secondaria - Stru | https://ic1montichiari.edu.it/albo-pretorio/nuovo-avviso-di-interpello-conferimento-di-n-1-supplenza-fino-al-22122026-n-18-h |
+| 2026-12-15 06:43 | I.C. SUD 1 BRESCIA | BRESCIA | Avviso di interpello per conferimento di n. 1 supplenza fino al 22/12/2026 n. 18 h settimanali - Secondaria I - Strument | https://ic1montichiari.edu.it/albo-pretorio/avviso-di-interpello-conferimento-di-n-1-supplenza-fino-al-22122026-n-18-h |
